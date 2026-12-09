@@ -1,8 +1,8 @@
 # Ferhat Koç
 
-Quantum Analiz'in kurucusu. Data / ML / AI mühendisi, Bursa.
+Data / ML / AI mühendisi, İstatistik mezunu (2026), Bursa.
 
-Quantum Analiz, Borsa İstanbul için kural tabanlı, açıklanabilir bir karar destek uygulaması. Python/FastAPI arka ucunu, veri hattını, doğrulama sürecini ve mobil arayüzü (React Native + Expo) tek başıma geliştiriyorum. Ürünün ilkesi: "Piyasa tahmin edilmez, okunur."
+Borsa İstanbul için kural tabanlı, açıklanabilir bir karar destek uygulaması olan Quantum Analiz'i geliştirdim. Python/FastAPI arka ucunu, veri hattını, doğrulama sürecini ve mobil arayüzü (React Native + Expo) tek başıma yazdım. İlkesi: "Piyasa tahmin edilmez, okunur."
 
 ## Üzerinde çalıştıklarım
 
