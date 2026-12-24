@@ -21,35 +21,15 @@
 
 ## Son projeler
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<p align="center">
+  <a href="https://github.com/ferhattkoc-ml/sise-seviye-tahmini"><img src="docs/kart-sise.png" width="48%" alt="Şişede su seviyesi"></a>
+  <a href="https://github.com/ferhattkoc-ml/barkod-tespit"><img src="docs/kart-barkod.png" width="48%" alt="Barkod tespit ve okuma"></a>
+</p>
 
-<a href="https://github.com/ferhattkoc-ml/sise-seviye-tahmini"><img src="https://raw.githubusercontent.com/ferhattkoc-ml/sise-seviye-tahmini/main/docs/final_test_tahminler.jpg" alt="Şişede su seviyesi tahmini"></a>
-
-**[Şişede su seviyesi](https://github.com/ferhattkoc-ml/sise-seviye-tahmini)**<br>
-Kamerayla şişedeki suyun mililitresini tahmin ettim. Modelin seviyeyi değil sahneyi ezberlediğini fark edip veriyi yeniden topladım; görmediği şişe ve yerde 57,5 ml hata (hep ortalamayı söyleyen tahmin: 100 ml).<br>
-<sub>PyTorch · YOLO · OpenCV</sub>
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://github.com/ferhattkoc-ml/barkod-tespit"><img src="https://raw.githubusercontent.com/ferhattkoc-ml/barkod-tespit/main/docs/ornek_cikti.jpg" alt="Barkod tespiti ve okuma"></a>
-
-**[Barkod tespit ve okuma](https://github.com/ferhattkoc-ml/barkod-tespit)**<br>
-Code128 barkodu YOLO ile bulup OpenCV ile düzeltip okuyan hat. Sentetik veriyle eğitildi, telefonla çektiğim gerçek fotoğraflarda ölçüldü (80 barkodun 57'si okundu, düz okuyucu 16).<br>
-<sub>YOLO11n · OpenCV · zxing-cpp</sub>
-
-</td>
-</tr>
-</table>
-
-| Proje | Ne |
-|---|---|
-| [bist-fiyat-kalite-paneli](https://github.com/ferhattkoc-ml/bist-fiyat-kalite-paneli) | 630 hissenin 2,2 milyon satırlık fiyat verisinde kural tabanlı kalite analizi (Python, 9 birim test) ve Power BI paneli (17 DAX ölçüsü) |
-| [agent-eval-harness](https://github.com/ferhattkoc-ml/agent-eval-harness) | Araç çağıran yapay zekâ ajanları için test altyapısı: izler, değerlendiriciler, onay kapısı, regresyon tabanları |
-| [book-analytics-etl-scd2](https://github.com/ferhattkoc-ml/book-analytics-etl-scd2) | SCD Type 2, doğrulama katmanı ve çalışma günlüğü olan ETL hattı |
-| [arac_fiyat_tahmin](https://github.com/ferhattkoc-ml/arac_fiyat_tahmin) | CatBoost + SHAP ile ikinci el araç fiyat tahmini (R² 0,97), SDÜ İstatistik lisans araştırma projeleri bölüm birincisi |
+- **[bist-fiyat-kalite-paneli](https://github.com/ferhattkoc-ml/bist-fiyat-kalite-paneli):** 630 hissenin 2,2 milyon satırlık fiyat verisinde kural tabanlı kalite analizi (Python, 9 birim test) ve Power BI paneli (17 DAX ölçüsü)
+- **[agent-eval-harness](https://github.com/ferhattkoc-ml/agent-eval-harness):** araç çağıran yapay zekâ ajanları için test altyapısı: izler, değerlendiriciler, onay kapısı, regresyon tabanları
+- **[book-analytics-etl-scd2](https://github.com/ferhattkoc-ml/book-analytics-etl-scd2):** SCD Type 2, doğrulama katmanı ve çalışma günlüğü olan ETL hattı
+- **[arac_fiyat_tahmin](https://github.com/ferhattkoc-ml/arac_fiyat_tahmin):** CatBoost + SHAP ile ikinci el araç fiyat tahmini (R² 0,97), SDÜ İstatistik lisans araştırma projeleri bölüm birincisi
 
 ## Quantum Analiz
 
