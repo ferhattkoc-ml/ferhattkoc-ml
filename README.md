@@ -12,7 +12,7 @@
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?logo=powerbi&logoColor=black)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
 
-**Şu an iş arıyorum: veri analizi, BI, ML / AI mühendisliği.**<br>
+**Şu an iş arıyorum: veri mühendisliği, veri analizi, BI, ML / AI mühendisliği.**<br>
 [ferhatkoc154@gmail.com](mailto:ferhatkoc154@gmail.com)
 
 </div>
