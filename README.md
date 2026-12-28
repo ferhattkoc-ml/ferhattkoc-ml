@@ -6,41 +6,58 @@
 </picture>
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?logo=postgresql&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?logo=powerbi&logoColor=black)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?logo=powerbi&logoColor=black)
 
-**Veri mühendisliği · Veri analizi · BI · ML / AI**<br>
-[ferhatkoc154@gmail.com](mailto:ferhatkoc154@gmail.com)
+**Data Engineer · AI Engineer · ML**<br>
+[LinkedIn](https://www.linkedin.com/in/ferhattkocc) · [ferhatkoc154@gmail.com](mailto:ferhatkoc154@gmail.com)
+
+**🇹🇷 Türkçe** · [🇬🇧 English](#english)
 
 </div>
 
-İstatistik mezunuyum (2026, SDÜ). Veriyi toplamayı, ölçmeyi ve sonucu abartmadan anlatmayı seviyorum. Projelerimde kuralları sonuçlardan önce yazarım; bir sonuç fazla güzel çıkarsa önce bölmeyi ve veriyi sorgularım.
+## 🇹🇷 Hakkımda
 
-## Son projeler
+İstatistik mezunuyum (2026, SDÜ), Bursa. Veri hatları, makine öğrenmesi ve yapay zekâ projeleri geliştiriyorum; sonuçları ölçerek ve sınırlarıyla birlikte anlatırım.
 
-<p align="center">
-  <a href="https://github.com/ferhattkoc-ml/sise-seviye-tahmini"><img src="docs/kart-sise.png" width="48%" alt="Şişede su seviyesi"></a>
-  <a href="https://github.com/ferhattkoc-ml/barkod-tespit"><img src="docs/kart-barkod.png" width="48%" alt="Barkod tespit ve okuma"></a>
-</p>
+## Öne çıkan projeler
 
-- **[bist-fiyat-kalite-paneli](https://github.com/ferhattkoc-ml/bist-fiyat-kalite-paneli):** 630 hissenin 2,2 milyon satırlık fiyat verisinde kural tabanlı kalite analizi (Python, 9 birim test) ve Power BI paneli (17 DAX ölçüsü)
-- **[agent-eval-harness](https://github.com/ferhattkoc-ml/agent-eval-harness):** araç çağıran yapay zekâ ajanları için test altyapısı: izler, değerlendiriciler, onay kapısı, regresyon tabanları
-- **[book-analytics-etl-scd2](https://github.com/ferhattkoc-ml/book-analytics-etl-scd2):** SCD Type 2, doğrulama katmanı ve çalışma günlüğü olan ETL hattı
-- **[arac_fiyat_tahmin](https://github.com/ferhattkoc-ml/arac_fiyat_tahmin):** CatBoost + SHAP ile ikinci el araç fiyat tahmini (R² 0,97), SDÜ İstatistik lisans araştırma projeleri bölüm birincisi
+- **[otomatik-mail-asistan](https://github.com/ferhattkoc-ml/otomatik-mail-asistan)**: müşteri fiyat ve stok maillerini yalnızca firmanın kendi katalogundaki bilgiyle cevaplayan asistan. Yapay zekâ maili anlıyor, cevabı şablon yazıyor, emin olunmayan durumlar insana gidiyor. 246 etiketli mailde ölçüldü, 1.731 otomatik test.
+- **[agent-eval-harness](https://github.com/ferhattkoc-ml/agent-eval-harness)**: araç çağıran yapay zekâ ajanları için test altyapısı: izler, değerlendiriciler, onay kapısı, regresyon tabanları.
+- **[bist-fiyat-kalite-paneli](https://github.com/ferhattkoc-ml/bist-fiyat-kalite-paneli)**: 630 hissenin 2,2 milyon satırlık fiyat verisinde kural tabanlı kalite analizi (Python) ve Power BI paneli.
+- **[book-analytics-etl-scd2](https://github.com/ferhattkoc-ml/book-analytics-etl-scd2)**: SCD Type 2, doğrulama katmanı ve çalışma günlüğü olan ETL hattı.
+- **[arac_fiyat_tahmin](https://github.com/ferhattkoc-ml/arac_fiyat_tahmin)**: CatBoost + SHAP ile ikinci el araç fiyat tahmini (R² 0,97), SDÜ İstatistik araştırma projeleri bölüm birincisi.
 
-## Quantum Analiz
+Diğer: [quantum-analiz](https://github.com/ferhattkoc-ml/quantum-analiz) (kural tabanlı finansal analiz motoru mimarisi), [validation-methodology](https://github.com/ferhattkoc-ml/validation-methodology), [multi-agent-systems](https://github.com/ferhattkoc-ml/multi-agent-systems), [barkod-tespit](https://github.com/ferhattkoc-ml/barkod-tespit) (görüntü işleme).
 
-Borsa İstanbul için kural tabanlı, açıklanabilir bir karar destek uygulaması geliştirdim: Python/FastAPI arka ucu, veri hattı, doğrulama süreci ve mobil arayüz (React Native + Expo), hepsini tek başıma. İlkesi: "Piyasa tahmin edilmez, okunur." Ürün şu an yayında değil; destek bulamadığım için beklemeye aldım. Mimarisi ve doğrulama yaklaşımı [quantum-analiz](https://github.com/ferhattkoc-ml/quantum-analiz) ve [validation-methodology](https://github.com/ferhattkoc-ml/validation-methodology) depolarında açık.
+## Teknolojiler
 
-Diğerleri: [multi-agent-systems](https://github.com/ferhattkoc-ml/multi-agent-systems) (insan onaylı çoklu ajan paneli), [ames-housing-regression-comparison](https://github.com/ferhattkoc-ml/ames-housing-regression-comparison) (regresyon karşılaştırması).
+**Veri:** Python, SQL, pandas, PostgreSQL, ETL, Power BI<br>
+**ML / AI:** scikit-learn, CatBoost, PyTorch, LLM değerlendirme<br>
+**Geliştirme:** FastAPI, TypeScript, Next.js, React Native, AWS
 
-## Nasıl çalışırım
+---
 
-- Eşikleri ve ölçüm kurallarını sonuçları görmeden yazarım, modeli görmediği veride sınarım.
-- Bilinen hataları kasten ekleyip doğrulama katmanının yakalayıp yakalamadığına bakarım.
-- Güvenilir bir değerlendirme yapamadığım yerde sonuç üretmem, sınırı açıkça yazarım.
+<a id="english"></a>
 
-<sub>Python, PyTorch, OpenCV, YOLO, scikit-learn, pandas, SQL, FastAPI, PostgreSQL, Power BI, React Native, TypeScript, AWS</sub>
+## 🇬🇧 About
+
+Statistics graduate (2026, SDÜ), based in Bursa, Türkiye. I build data pipelines, machine learning and AI projects, and I report results together with how they were measured and where they stop working.
+
+## Featured projects
+
+- **[otomatik-mail-asistan](https://github.com/ferhattkoc-ml/otomatik-mail-asistan)**: assistant that answers customer price and stock emails using only the company's own catalog. The LLM understands the email, a template writes the reply, and uncertain cases go to a human. Measured on 246 labelled emails, 1,731 automated tests.
+- **[agent-eval-harness](https://github.com/ferhattkoc-ml/agent-eval-harness)**: test harness for tool-calling AI agents: traces, graders, approval gate, regression baselines.
+- **[bist-fiyat-kalite-paneli](https://github.com/ferhattkoc-ml/bist-fiyat-kalite-paneli)**: rule-based data quality analysis on 2.2 million rows of price data for 630 stocks (Python) with a Power BI dashboard.
+- **[book-analytics-etl-scd2](https://github.com/ferhattkoc-ml/book-analytics-etl-scd2)**: ETL pipeline with SCD Type 2, a validation layer and run logging.
+- **[arac_fiyat_tahmin](https://github.com/ferhattkoc-ml/arac_fiyat_tahmin)**: used-car price prediction with CatBoost + SHAP (R² 0.97), 1st place in the SDÜ Statistics undergraduate research competition.
+
+Also: [quantum-analiz](https://github.com/ferhattkoc-ml/quantum-analiz) (architecture of a rule-based financial analytics engine), [validation-methodology](https://github.com/ferhattkoc-ml/validation-methodology), [multi-agent-systems](https://github.com/ferhattkoc-ml/multi-agent-systems), [barkod-tespit](https://github.com/ferhattkoc-ml/barkod-tespit) (computer vision).
+
+## Tech
+
+**Data:** Python, SQL, pandas, PostgreSQL, ETL, Power BI<br>
+**ML / AI:** scikit-learn, CatBoost, PyTorch, LLM evaluation<br>
+**Engineering:** FastAPI, TypeScript, Next.js, React Native, AWS
