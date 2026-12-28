@@ -8,7 +8,7 @@
 
 </div>
 
-Statistics graduate (2026, SDÜ). I build data pipelines, machine learning and AI projects, and I report results together with how they were measured and where they stop working.
+Hi, I'm Ferhat. I studied statistics (SDÜ, 2026) and I'm based in Bursa. I like working with data and turning an idea into something that actually runs: I've built the pipeline, the model and the interface myself. I'm looking to join a team in data and AI.
 
 ## Featured projects
 

@@ -8,7 +8,7 @@
 
 </div>
 
-İstatistik mezunuyum (2026, SDÜ). Veri hatları, makine öğrenmesi ve yapay zekâ projeleri geliştiriyorum; sonuçları nasıl ölçtüğümle ve nerede işe yaramadığıyla birlikte anlatırım.
+Merhaba, ben Ferhat. İstatistik okudum (SDÜ, 2026), Bursa'dayım. Veriyle uğraşmayı ve bir fikri baştan sona çalışan bir ürüne çevirmeyi seviyorum: veri hattını, modeli ve arayüzü kendim kurdum. Şimdi veri ve yapay zekâ alanında bir ekibe katılmak istiyorum.
 
 ## Öne çıkan projeler
 
